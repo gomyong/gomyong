@@ -28,6 +28,9 @@
 | :--- | :--- | :--- |
 | [**`brand-impersonation-radar`**](https://github.com/gomyong/brand-impersonation-radar-) | 외부 패키지 의존성 없이 Google CSE + Meta Graph API로 브랜드 사칭 계정·광고를 탐지하고 SQLite 중복 제거 후 Slack 보고 | `Python (Zero-Dep)` `SQLite` `Slack` `Meta API` |
 | [**`ad-report-slackbot-kit`**](https://github.com/gomyong/ad-report-slackbot-kit-) | 클라우드 엑셀 리포트 자동 파싱 + Gemini 기반 소재별 ON/OFF 진단 리포트를 GitHub Actions로 평일 정시 Slack 발송 | `Python` `Pandas` `Gemini` `GitHub Actions` |
+| [**`meta-weekly-sheet-sync`**](https://github.com/gomyong/meta-weekly-sheet-sync) | Meta Marketing API 연간 누적 데이터를 주간 Google Sheets로 서식·수식 보존 동기화 및 신규 캠페인 탭 자동 생성 | `Python` `Meta API` `Google Sheets` `cron-job.org` |
+| [**`weekly-trend-digest-bot`**](https://github.com/gomyong/weekly-trend-digest-bot) | 경쟁사 뉴스레터 IMAP 필터링 + Gemini Search Grounding으로 프로모션·트렌드를 분석해 매주 월요일 Slack 브리핑 | `Python` `IMAP` `Gemini Grounding` `GitHub Actions` |
+| [**`slack-promo-doc-bot`**](https://github.com/gomyong/slack-promo-doc-bot) | Slack `/기획안` 모달 입력만으로 Google Drive 폴더 생성 + WBS·손익 수식·AI 카피가 완비된 7대 표준 기획 시트 자동 생성 | `Python` `Slack Bolt` `Google Drive/Sheets` `Gemini` |
 
 ### 3. Domain AI Agents & Product Builds
 | Repository | What It Does | Key Tech |
