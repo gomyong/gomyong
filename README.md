@@ -52,6 +52,7 @@
 | :--- | :--- | :--- | :--- |
 | **`finding-Ten-Bagger`** | 최신 공시(10-Q/DART) 실시간 리서치와 4-Gate 스크리닝, 사전 부검(Pre-Mortem), 요구 CAGR 역산을 수행하는 투자 분석 에이전트 | [GitHub](https://github.com/gomyong/finding-Ten-Bagger) | `AI Agent` `Prompt Pipeline` `Financial Analysis` |
 | **`my-home-finder`** | 스트레스 DSR·LTV 시뮬레이터와 국토부 실거래가·청약홈 Open API를 결합한 대화형 부동산 코치 CLI (`--demo` 지원) | [GitHub](https://github.com/gomyong/my-home-finder) | `Python` `Public Open API` `Agent Skill` |
+| **`Technical-GEO-And-SEO-Diagnostic-Architect`** | `robots.txt` AI 봇 분리·WAF 프로브·Raw vs Playwright DOM·`JSON-LD`·RAG 청킹(40~60단어)을 실측 진단하고, 경영진 요약·유관 부서 요청서·즉시 적용 코드 3부 보고서를 생성하는 GEO/AEO/SEO 에이전트 파이프라인 | [GitHub](https://github.com/gomyong/Technical-GEO-And-SEO-Diagnostic-Architect) | `Python` `httpx` `Playwright` `JSON-LD` `GEO/AEO` |
 
 ---
 
